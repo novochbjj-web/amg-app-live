@@ -1,0 +1,25 @@
+{
+  "name": "AMG — Akademia Mistrzowskiej Gry",
+  "short_name": "AMG",
+  "description": "Aplikacja Akademii Mistrzowskiej Gry: zajęcia, obecność i płatności.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b101a",
+  "theme_color": "#111827",
+  "icons": [
+    {
+      "src": "/amg-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/amg-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
